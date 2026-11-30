@@ -1,0 +1,16 @@
+# Lai Man To
+
+Lai Man To is an AI engineer in Hong Kong. He studies Computer Engineering and AI at HKUST and graduates in spring 2027.
+
+## This site
+- https://tototofu123.github.io/music-shuffler : Music shuffler, Smart web based music playlist shuffler.
+
+## Contact
+- Email: tototofu0601@gmail.com
+- GitHub: https://github.com/tototofu123
+- LinkedIn: https://www.linkedin.com/in/lai-man-to
+
+## Portfolio
+- https://tototofu.com/ : Main portfolio
+- https://lai.codes/ : Portfolio with CVs
+- https://tototofu123.github.io/ : Project hub
