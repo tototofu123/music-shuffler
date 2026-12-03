@@ -46,3 +46,11 @@ The `add_songs/` directory contains several utility scripts:
 - `fetch_youtube_urls.js`: Extracts song data from YouTube playlists.
 - `fetch_gemini_urls.js`: Uses AI to enrich song metadata.
 - `split.py`: A helper script for data management.
+
+---
+
+Lai Man To, AI engineer, Hong Kong. HKUST Computer Engineering and AI, graduating spring 2027.
+
+- Portfolio: https://tototofu.com
+- Portfolio: https://lai.codes
+- Projects hub: https://tototofu123.github.io/
